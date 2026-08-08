@@ -6,8 +6,7 @@ Built using **PHP, MySQL, HTML, CSS, and JavaScript**.
 
 ---
 
-## 🌐 Live Demo
-🔗 [charity-management.wuaze.com](http://charity-management.wuaze.com)
+
 
 ## 💻 GitHub Repository
 🔗 [Charity Management Repo](https://github.com/Anji114109/Charity-Management)
